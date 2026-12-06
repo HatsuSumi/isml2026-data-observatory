@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-20 - 2026-11-21",
+  "event": "第三阶段第六轮-恒星男子紫水晶垂饰赛",
+  "rounds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "data": [
+    {
+      "participantId": "SM028",
+      "name": "菜月昴",
+      "ip": "Re:从零开始的异世界生活",
+      "avatar": "https://cdn.isml.app/static/avatar/main/1503.png",
+      "votes": [
+        919,
+        937,
+        990,
+        1043,
+        1173,
+        1304,
+        1566
+      ],
+      "finalRank": 2,
+      "eliminationRound": 7,
+      "finalResult": "淘汰"
+    },
+    {
+      "participantId": "SM001",
+      "name": "空",
+      "ip": "NO GAME NO LIFE 游戏人生",
+      "avatar": "https://cdn.isml.app/static/avatar/main/1344.png",
+      "votes": [
+        396,
+        468,
+        504,
+        566,
+        null,
+        null,
+        null
+      ],
+      "finalRank": 5,
+      "eliminationRound": 4,
+      "finalResult": "淘汰"
+    },
+    {
+      "participantId": "SM003",
+      "name": "里克·多拉",
+      "ip": "NO GAME NO LIFE 游戏人生",
+      "avatar": "https://cdn.isml.app/static/avatar/main/2206.png",
+      "votes": [
+        286,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "finalRank": 8,
+      "eliminationRound": 1,
+      "finalResult": "淘汰"
+    },
+    {
+      "participantId": "SM017",
+      "name": "石上优",
+      "ip": "辉夜大小姐想让我告白～天才们的恋爱头脑战～",
+      "avatar": "https://cdn.isml.app/static/avatar/main/2531.png",
+      "votes": [
+        316,
+        343,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "finalRank": 7,
+      "eliminationRound": 2,
+      "finalResult": "淘汰"
+    },
+    {
+      "participantId": "SM021",
+      "name": "空条承太郎",
+      "ip": "JoJo的奇妙冒险",
+      "avatar": "https://cdn.isml.app/static/avatar/main/825.png",
+      "votes": [
+        385,
+        410,
+        445,
+        null,
+        null,
+        null,
+        null
+      ],
+      "finalRank": 6,
+      "eliminationRound": 3,
+      "finalResult": "淘汰"
+    },
+    {
+      "participantId": "SM006",
+      "name": "五条悟",
+      "ip": "咒术回战",
+      "avatar": "https://cdn.isml.app/static/avatar/main/2799.png",
+      "votes": [
+        534,
+        553,
+        586,
+        651,
+        726,
+        895,
+        null
+      ],
+      "finalRank": 3,
+      "eliminationRound": 6,
+      "finalResult": "淘汰"
+    },
+    {
+      "participantId": "SM008",
+      "name": "晓山瑞希",
+      "ip": "世界计划 缤纷舞台！ feat. 初音未来",
+      "avatar": "https://cdn.isml.app/static/avatar/main/3517.png",
+      "votes": [
+        1863,
+        1884,
+        1921,
+        1962,
+        2037,
+        2150,
+        2361
+      ],
+      "finalRank": 1,
+      "eliminationRound": null,
+      "finalResult": "胜者"
+    },
+    {
+      "participantId": "SM024",
+      "name": "夜神月",
+      "ip": "死亡笔记",
+      "avatar": "https://cdn.isml.app/static/avatar/main/365.png",
+      "votes": [
+        442,
+        463,
+        505,
+        587,
+        666,
+        null,
+        null
+      ],
+      "finalRank": 4,
+      "eliminationRound": 5,
+      "finalResult": "淘汰"
+    }
+  ]
+}

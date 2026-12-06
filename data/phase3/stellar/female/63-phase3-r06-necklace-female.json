@@ -1,0 +1,132 @@
+{
+  "date": "2026-11-20 - 2026-11-21",
+  "event": "第三阶段第六轮-恒星女子紫水晶项链赛",
+  "rounds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "data": [
+    {
+      "participantId": "SF093",
+      "name": "雷姆",
+      "ip": "Re:从零开始的异世界生活",
+      "avatar": "https://cdn.isml.app/static/avatar/main/1506.png",
+      "votes": [
+        2569,
+        2611,
+        2642,
+        2705
+      ],
+      "finalRank": 1,
+      "eliminationRound": null,
+      "finalResult": "胜者"
+    },
+    {
+      "participantId": "SF017",
+      "name": "白",
+      "ip": "NO GAME NO LIFE 游戏人生",
+      "avatar": "https://cdn.isml.app/static/avatar/main/1342.png",
+      "votes": [
+        335,
+        null,
+        null,
+        null
+      ],
+      "finalRank": 8,
+      "eliminationRound": 1,
+      "finalResult": "淘汰"
+    },
+    {
+      "participantId": "SF019",
+      "name": "长崎爽世",
+      "ip": "BanG Dream!",
+      "avatar": "https://cdn.isml.app/static/avatar/main/3159.png",
+      "votes": [
+        389,
+        412,
+        497,
+        540
+      ],
+      "finalRank": 5,
+      "eliminationRound": 4,
+      "finalResult": "淘汰"
+    },
+    {
+      "participantId": "SF002",
+      "name": "时崎狂三",
+      "ip": "约会大作战",
+      "avatar": "https://cdn.isml.app/static/avatar/main/355.png",
+      "votes": [
+        440,
+        470,
+        507,
+        584
+      ],
+      "finalRank": 4,
+      "eliminationRound": 4,
+      "finalResult": "淘汰"
+    },
+    {
+      "participantId": "SF022",
+      "name": "小鸟游六花",
+      "ip": "中二病也要谈恋爱！",
+      "avatar": "https://cdn.isml.app/static/avatar/main/263.png",
+      "votes": [
+        513,
+        548,
+        588,
+        673
+      ],
+      "finalRank": 2,
+      "eliminationRound": 4,
+      "finalResult": "淘汰"
+    },
+    {
+      "participantId": "SF020",
+      "name": "友利奈绪",
+      "ip": "Charlotte",
+      "avatar": "https://cdn.isml.app/static/avatar/main/247.png",
+      "votes": [
+        405,
+        436,
+        483,
+        null
+      ],
+      "finalRank": 6,
+      "eliminationRound": 3,
+      "finalResult": "淘汰"
+    },
+    {
+      "participantId": "SF028",
+      "name": "若叶睦 Mortis",
+      "ip": "BanG Dream!",
+      "avatar": "https://cdn.isml.app/static/avatar/main/3164.png",
+      "votes": [
+        373,
+        407,
+        null,
+        null
+      ],
+      "finalRank": 7,
+      "eliminationRound": 2,
+      "finalResult": "淘汰"
+    },
+    {
+      "participantId": "SF034",
+      "name": "爱蜜莉雅",
+      "ip": "Re:从零开始的异世界生活",
+      "avatar": "https://cdn.isml.app/static/avatar/main/1501.png",
+      "votes": [
+        500,
+        538,
+        585,
+        671
+      ],
+      "finalRank": 3,
+      "eliminationRound": 4,
+      "finalResult": "淘汰"
+    }
+  ]
+}

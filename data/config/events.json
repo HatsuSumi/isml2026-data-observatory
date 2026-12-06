@@ -1511,14 +1511,58 @@
                         "start": "2026-11-20 20:00:00",
                         "end": "2026-11-21 19:59:59"
                     },
+                    "stats": {
+                        "votes": {
+                            "total": 6286
+                        }
+                    },
                     "matches": [
                         {
-                            "title": "第三阶段第六轮",
-                            "phase": "第三阶段"
+                            "title": "第三阶段第六轮-恒星女子紫水晶项链赛",
+                            "id": "phase3-r06-necklace-female",
+                            "phase": "第三阶段",
+                            "format": "necklace",
+                            "chartType": "line",
+                            "details": {
+                                "format": "排序复选制",
+                                "qualified": {
+                                    "description": "8名角色按轮次逐轮淘汰，最终产生胜者"
+                                }
+                            },
+                            "links": {
+                                "visualization": "pages/visualization/visualization.html?id=phase3-r06-necklace-female",
+                                "table": "pages/tables/battle-table.html?id=phase3-r06-necklace-female",
+                                "data": "data/phase3/stellar/female/63-phase3-r06-necklace-female.json",
+                                "internalData": "data/internal/phase3/stellar/female/63-phase3-r06-necklace-female.json",
+                                "rules": "pages/rules/rules.html?id=phase3"
+                            }
+                        },
+                        {
+                            "title": "第三阶段第六轮-恒星男子紫水晶垂饰赛",
+                            "id": "phase3-r06-necklace-male",
+                            "phase": "第三阶段",
+                            "format": "necklace",
+                            "chartType": "line",
+                            "details": {
+                                "format": "排序复选制",
+                                "qualified": {
+                                    "description": "8名角色按轮次逐轮淘汰，最终产生胜者"
+                                }
+                            },
+                            "links": {
+                                "visualization": "pages/visualization/visualization.html?id=phase3-r06-necklace-male",
+                                "table": "pages/tables/battle-table.html?id=phase3-r06-necklace-male",
+                                "data": "data/phase3/stellar/male/64-phase3-r06-necklace-male.json",
+                                "internalData": "data/internal/phase3/stellar/male/64-phase3-r06-necklace-male.json",
+                                "rules": "pages/rules/rules.html?id=phase3"
+                            }
                         }
                     ],
                     "details": {
-                        "format": ""
+                        "format": "排序复选制",
+                        "qualified": {
+                            "description": "8名角色按轮次逐轮淘汰，最终产生胜者"
+                        }
                     }
                 },
                 {

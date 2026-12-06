@@ -1,0 +1,216 @@
+{
+  "date": "2026-11-20 - 2026-11-21",
+  "event": "第三阶段第六轮-恒星男子紫水晶垂饰赛",
+  "data": [
+    {
+      "round": 1,
+      "contestants": [
+        {
+          "participantId": "SM028",
+          "votes": 919,
+          "status": "active"
+        },
+        {
+          "participantId": "SM001",
+          "votes": 396,
+          "status": "active"
+        },
+        {
+          "participantId": "SM003",
+          "votes": 286,
+          "status": "eliminated"
+        },
+        {
+          "participantId": "SM017",
+          "votes": 316,
+          "status": "active"
+        },
+        {
+          "participantId": "SM021",
+          "votes": 385,
+          "status": "active"
+        },
+        {
+          "participantId": "SM006",
+          "votes": 534,
+          "status": "active"
+        },
+        {
+          "participantId": "SM008",
+          "votes": 1863,
+          "status": "active"
+        },
+        {
+          "participantId": "SM024",
+          "votes": 442,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "contestants": [
+        {
+          "participantId": "SM028",
+          "votes": 937,
+          "status": "active"
+        },
+        {
+          "participantId": "SM001",
+          "votes": 468,
+          "status": "active"
+        },
+        {
+          "participantId": "SM017",
+          "votes": 343,
+          "status": "eliminated"
+        },
+        {
+          "participantId": "SM021",
+          "votes": 410,
+          "status": "active"
+        },
+        {
+          "participantId": "SM006",
+          "votes": 553,
+          "status": "active"
+        },
+        {
+          "participantId": "SM008",
+          "votes": 1884,
+          "status": "active"
+        },
+        {
+          "participantId": "SM024",
+          "votes": 463,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "contestants": [
+        {
+          "participantId": "SM028",
+          "votes": 990,
+          "status": "active"
+        },
+        {
+          "participantId": "SM001",
+          "votes": 504,
+          "status": "active"
+        },
+        {
+          "participantId": "SM021",
+          "votes": 445,
+          "status": "eliminated"
+        },
+        {
+          "participantId": "SM006",
+          "votes": 586,
+          "status": "active"
+        },
+        {
+          "participantId": "SM008",
+          "votes": 1921,
+          "status": "active"
+        },
+        {
+          "participantId": "SM024",
+          "votes": 505,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "contestants": [
+        {
+          "participantId": "SM028",
+          "votes": 1043,
+          "status": "active"
+        },
+        {
+          "participantId": "SM001",
+          "votes": 566,
+          "status": "eliminated"
+        },
+        {
+          "participantId": "SM006",
+          "votes": 651,
+          "status": "active"
+        },
+        {
+          "participantId": "SM008",
+          "votes": 1962,
+          "status": "active"
+        },
+        {
+          "participantId": "SM024",
+          "votes": 587,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "contestants": [
+        {
+          "participantId": "SM028",
+          "votes": 1173,
+          "status": "active"
+        },
+        {
+          "participantId": "SM006",
+          "votes": 726,
+          "status": "active"
+        },
+        {
+          "participantId": "SM008",
+          "votes": 2037,
+          "status": "active"
+        },
+        {
+          "participantId": "SM024",
+          "votes": 666,
+          "status": "eliminated"
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "contestants": [
+        {
+          "participantId": "SM028",
+          "votes": 1304,
+          "status": "active"
+        },
+        {
+          "participantId": "SM006",
+          "votes": 895,
+          "status": "eliminated"
+        },
+        {
+          "participantId": "SM008",
+          "votes": 2150,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "contestants": [
+        {
+          "participantId": "SM028",
+          "votes": 1566,
+          "status": "eliminated"
+        },
+        {
+          "participantId": "SM008",
+          "votes": 2361,
+          "status": "winner"
+        }
+      ]
+    }
+  ]
+}

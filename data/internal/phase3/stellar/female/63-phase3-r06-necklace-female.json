@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-20 - 2026-11-21",
+  "event": "第三阶段第六轮-恒星女子紫水晶项链赛",
+  "data": [
+    {
+      "round": 1,
+      "contestants": [
+        {
+          "participantId": "SF093",
+          "votes": 2569,
+          "status": "active"
+        },
+        {
+          "participantId": "SF017",
+          "votes": 335,
+          "status": "eliminated"
+        },
+        {
+          "participantId": "SF019",
+          "votes": 389,
+          "status": "active"
+        },
+        {
+          "participantId": "SF002",
+          "votes": 440,
+          "status": "active"
+        },
+        {
+          "participantId": "SF022",
+          "votes": 513,
+          "status": "active"
+        },
+        {
+          "participantId": "SF020",
+          "votes": 405,
+          "status": "active"
+        },
+        {
+          "participantId": "SF028",
+          "votes": 373,
+          "status": "active"
+        },
+        {
+          "participantId": "SF034",
+          "votes": 500,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "contestants": [
+        {
+          "participantId": "SF093",
+          "votes": 2611,
+          "status": "active"
+        },
+        {
+          "participantId": "SF019",
+          "votes": 412,
+          "status": "active"
+        },
+        {
+          "participantId": "SF002",
+          "votes": 470,
+          "status": "active"
+        },
+        {
+          "participantId": "SF022",
+          "votes": 548,
+          "status": "active"
+        },
+        {
+          "participantId": "SF020",
+          "votes": 436,
+          "status": "active"
+        },
+        {
+          "participantId": "SF028",
+          "votes": 407,
+          "status": "eliminated"
+        },
+        {
+          "participantId": "SF034",
+          "votes": 538,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "contestants": [
+        {
+          "participantId": "SF093",
+          "votes": 2642,
+          "status": "active"
+        },
+        {
+          "participantId": "SF019",
+          "votes": 497,
+          "status": "active"
+        },
+        {
+          "participantId": "SF002",
+          "votes": 507,
+          "status": "active"
+        },
+        {
+          "participantId": "SF022",
+          "votes": 588,
+          "status": "active"
+        },
+        {
+          "participantId": "SF020",
+          "votes": 483,
+          "status": "eliminated"
+        },
+        {
+          "participantId": "SF034",
+          "votes": 585,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "contestants": [
+        {
+          "participantId": "SF093",
+          "votes": 2705,
+          "status": "winner"
+        },
+        {
+          "participantId": "SF019",
+          "votes": 540,
+          "status": "eliminated"
+        },
+        {
+          "participantId": "SF002",
+          "votes": 584,
+          "status": "eliminated"
+        },
+        {
+          "participantId": "SF022",
+          "votes": 673,
+          "status": "eliminated"
+        },
+        {
+          "participantId": "SF034",
+          "votes": 671,
+          "status": "eliminated"
+        }
+      ]
+    }
+  ]
+}
