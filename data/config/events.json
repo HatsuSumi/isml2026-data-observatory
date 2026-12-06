@@ -937,7 +937,20 @@
                                 "data": "data/nomination/nova/spring/male/06-nova-spring-male-nomination.json"
                             }
                         }
-                    ]
+                    ],
+                    "details": {
+                        "requirements": "2026年4月1日至2026年6月30日期间在标准时长动画中登场的角色",
+                        "participants": {
+                            "total": 77,
+                            "female": 42,
+                            "male": 35
+                        },
+                        "qualified": {
+                            "total": 51,
+                            "female": 32,
+                            "male": 19
+                        }
+                    }
                 },
                 {
                     "dateRange": {
@@ -1274,7 +1287,20 @@
                                 "visualization": "pages/visualization/visualization.html?id=08-nova-summer-male-nomination"
                             }
                         }
-                    ]
+                    ],
+                    "details": {
+                        "requirements": "2026年7月1日至2026年9月30日期间在标准时长动画中登场的角色",
+                        "participants": {
+                            "total": 65,
+                            "female": 38,
+                            "male": 27
+                        },
+                        "qualified": {
+                            "total": 49,
+                            "female": 30,
+                            "male": 19
+                        }
+                    }
                 },
                 {
                     "dateRange": {

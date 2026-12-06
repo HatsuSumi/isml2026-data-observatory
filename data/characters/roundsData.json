@@ -1849,8 +1849,205 @@
             ]
         },
         "summer": {
-            "female": [],
-            "male": []
+            "female": [
+                {
+                    "participantId": "NF066"
+                },
+                {
+                    "participantId": "NF067"
+                },
+                {
+                    "participantId": "NF068"
+                },
+                {
+                    "participantId": "NF069"
+                },
+                {
+                    "participantId": "NF070"
+                },
+                {
+                    "participantId": "NF071"
+                },
+                {
+                    "participantId": "NF072"
+                },
+                {
+                    "participantId": "NF073"
+                },
+                {
+                    "participantId": "NF074"
+                },
+                {
+                    "participantId": "NF075"
+                },
+                {
+                    "participantId": "NF076"
+                },
+                {
+                    "participantId": "NF077"
+                },
+                {
+                    "participantId": "NF078"
+                },
+                {
+                    "participantId": "NF079"
+                },
+                {
+                    "participantId": "NF080"
+                },
+                {
+                    "participantId": "NF081"
+                },
+                {
+                    "participantId": "NF082"
+                },
+                {
+                    "participantId": "NF083"
+                },
+                {
+                    "participantId": "NF084"
+                },
+                {
+                    "participantId": "NF085"
+                },
+                {
+                    "participantId": "NF086"
+                },
+                {
+                    "participantId": "NF087"
+                },
+                {
+                    "participantId": "NF088"
+                },
+                {
+                    "participantId": "NF089"
+                },
+                {
+                    "participantId": "NF090"
+                },
+                {
+                    "participantId": "NF091"
+                },
+                {
+                    "participantId": "NF092"
+                },
+                {
+                    "participantId": "NF093"
+                },
+                {
+                    "participantId": "NF094"
+                },
+                {
+                    "participantId": "NF095"
+                },
+                {
+                    "participantId": "ENF021"
+                },
+                {
+                    "participantId": "ENF022"
+                },
+                {
+                    "participantId": "ENF023"
+                },
+                {
+                    "participantId": "ENF024"
+                },
+                {
+                    "participantId": "ENF025"
+                },
+                {
+                    "participantId": "ENF026"
+                },
+                {
+                    "participantId": "ENF027"
+                },
+                {
+                    "participantId": "ENF028"
+                }
+            ],
+            "male": [
+                {
+                    "participantId": "NM040"
+                },
+                {
+                    "participantId": "NM041"
+                },
+                {
+                    "participantId": "NM042"
+                },
+                {
+                    "participantId": "NM043"
+                },
+                {
+                    "participantId": "NM044"
+                },
+                {
+                    "participantId": "NM045"
+                },
+                {
+                    "participantId": "NM046"
+                },
+                {
+                    "participantId": "NM047"
+                },
+                {
+                    "participantId": "NM048"
+                },
+                {
+                    "participantId": "NM049"
+                },
+                {
+                    "participantId": "NM050"
+                },
+                {
+                    "participantId": "NM051"
+                },
+                {
+                    "participantId": "NM052"
+                },
+                {
+                    "participantId": "NM053"
+                },
+                {
+                    "participantId": "NM054"
+                },
+                {
+                    "participantId": "NM055"
+                },
+                {
+                    "participantId": "NM056"
+                },
+                {
+                    "participantId": "NM057"
+                },
+                {
+                    "participantId": "NM058"
+                },
+                {
+                    "participantId": "ENM022"
+                },
+                {
+                    "participantId": "ENM023"
+                },
+                {
+                    "participantId": "ENM024"
+                },
+                {
+                    "participantId": "ENM025"
+                },
+                {
+                    "participantId": "ENM026"
+                },
+                {
+                    "participantId": "ENM027"
+                },
+                {
+                    "participantId": "ENM028"
+                },
+                {
+                    "participantId": "ENM029"
+                }
+            ]
         },
         "autumn": {
             "female": [],

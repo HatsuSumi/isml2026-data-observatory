@@ -1591,8 +1591,206 @@
             ]
         },
         "summer": {
-            "female": [],
-            "male": []
+            "female": [
+                {
+                    "participantId": "NF066",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF067",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF068",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF069",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF070",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF071",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF072",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF073",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF074",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF075",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF076",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF077",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF078",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF079",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF080",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF081",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF082",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF083",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF084",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF085",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF086",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF087",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF088",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF089",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF090",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF091",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF092",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF093",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF094",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NF095",
+                    "status": "参赛中"
+                }
+            ],
+            "male": [
+                {
+                    "participantId": "NM040",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM041",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM042",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM043",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM044",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM045",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM046",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM047",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM048",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM049",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM050",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM051",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM052",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM053",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM054",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM055",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM056",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM057",
+                    "status": "参赛中"
+                },
+                {
+                    "participantId": "NM058",
+                    "status": "参赛中"
+                }
+            ]
         },
         "autumn": {
             "female": [],
