@@ -1394,5 +1394,53 @@
                 "votes": 780
             }
         ]
+    },
+    "第四阶段第三轮-女性组别": {
+        "top5": [
+            {
+                "participantId": "SF002",
+                "votes": 1283
+            },
+            {
+                "participantId": "SF001",
+                "votes": 1272
+            },
+            {
+                "participantId": "SF019",
+                "votes": 1241
+            },
+            {
+                "participantId": "SF093",
+                "votes": 1206
+            },
+            {
+                "participantId": "SF034",
+                "votes": 1073
+            }
+        ]
+    },
+    "第四阶段第三轮-男性组别": {
+        "top5": [
+            {
+                "participantId": "SM028",
+                "votes": 1330
+            },
+            {
+                "participantId": "SM003",
+                "votes": 882
+            },
+            {
+                "participantId": "SM001",
+                "votes": 836
+            },
+            {
+                "participantId": "SM004",
+                "votes": 830
+            },
+            {
+                "participantId": "SM104",
+                "votes": 828
+            }
+        ]
     }
 }
