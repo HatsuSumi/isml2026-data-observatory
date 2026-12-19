@@ -587,7 +587,7 @@
             "id": "milestone-38",
             "type": "milestone",
             "title": "杀老师 - 常规赛第50胜（第164位，50胜13负）（第三阶段第四轮达成）",
-            "src": "https://pic.imgdd.cc/i/0359tSXDSf5fY7TB0GOgWE.png",
+            "src": "https://pic.imgdd.cc/i/0359tXDbqIoUrYk8hrCNaK.png",
             "order": 540,
             "position": {
                 "x": 10,
@@ -683,8 +683,10 @@
             }
         },
         {
-            "id": "placeholder-61",
-            "type": "placeholder",
+            "id": "milestone-43",
+            "type": "milestone",
+            "title": "结城明日奈 - 全赛事第500场（第13位）（第四阶段第一轮达成）",
+            "src": "https://pic.imgdd.cc/i/035HLOLj07p9arF3R8NOHz.png",
             "order": 630,
             "position": {
                 "x": 82,
@@ -692,8 +694,10 @@
             }
         },
         {
-            "id": "placeholder-62",
-            "type": "placeholder",
+            "id": "milestone-44",
+            "type": "milestone",
+            "title": "利威尔·阿克曼 - 常规赛第200胜（第24位，200胜82负）（第四阶段第一轮达成）",
+            "src": "https://pic.imgdd.cc/i/035HLWm4ECb2ez8ueSWVw6.png",
             "order": 640,
             "position": {
                 "x": 90,
@@ -701,8 +705,10 @@
             }
         },
         {
-            "id": "placeholder-63",
-            "type": "placeholder",
+            "id": "milestone-45",
+            "type": "milestone",
+            "title": "比企谷八幡 - 全赛事第250场（第82位）（第四阶段第二轮达成）",
+            "src": "https://pic.imgdd.cc/i/035HLZKYoNRINFkkyblWSZ.png",
             "order": 650,
             "position": {
                 "x": 98,
@@ -710,8 +716,10 @@
             }
         },
         {
-            "id": "placeholder-64",
-            "type": "placeholder",
+            "id": "milestone-46",
+            "type": "milestone",
+            "title": "宇智波鼬 - 常规赛第50胜（第166位，50胜90负）（第四阶段第二轮达成）",
+            "src": "https://pic.imgdd.cc/i/035HLdU1B67ZVS7aEf15Ss.png",
             "order": 660,
             "position": {
                 "x": 98,
@@ -719,8 +727,10 @@
             }
         },
         {
-            "id": "placeholder-65",
-            "type": "placeholder",
+            "id": "milestone-47",
+            "type": "milestone",
+            "title": "田井中律 - 全赛事第150场（第173位）（第四阶段第三轮达成）",
+            "src": "https://pic.imgdd.cc/i/035HLi6o2BimggjIrB0fL7.png",
             "order": 670,
             "position": {
                 "x": 90,
@@ -728,8 +738,10 @@
             }
         },
         {
-            "id": "placeholder-66",
-            "type": "placeholder",
+            "id": "honor-09",
+            "type": "honor",
+            "title": "雷姆 - 紫水晶项链得主",
+            "src": "https://pic.imgdd.cc/i/035HLoSFAHjHTtqthwvvgV.png",
             "order": 680,
             "position": {
                 "x": 82,
@@ -737,8 +749,10 @@
             }
         },
         {
-            "id": "placeholder-67",
-            "type": "placeholder",
+            "id": "honor-10",
+            "type": "honor",
+            "title": "晓山瑞希 - 紫水晶垂饰得主",
+            "src": "https://pic.imgdd.cc/i/035HLvhqg5MYEMuBld2ywN.png",
             "order": 690,
             "position": {
                 "x": 74,
@@ -746,8 +760,10 @@
             }
         },
         {
-            "id": "placeholder-68",
-            "type": "placeholder",
+            "id": "honor-11",
+            "type": "honor",
+            "title": "辉夜 - 冬之王冠得主",
+            "src": "https://pic.imgdd.cc/i/035HLyOy1x5WS8KlFJqLug.png",
             "order": 700,
             "position": {
                 "x": 66,
@@ -755,8 +771,10 @@
             }
         },
         {
-            "id": "placeholder-69",
-            "type": "placeholder",
+            "id": "honor-12",
+            "type": "honor",
+            "title": "理查一世 - 冬之王冠得主",
+            "src": "https://pic.imgdd.cc/i/035HM4KsxUn07h2ISCmmpy.png",
             "order": 710,
             "position": {
                 "x": 58,
@@ -764,8 +782,10 @@
             }
         },
         {
-            "id": "placeholder-70",
-            "type": "placeholder",
+            "id": "honor-13",
+            "type": "honor",
+            "title": "酒寄彩叶 - 紫水晶手镯得主",
+            "src": "https://pic.imgdd.cc/i/035HMBcK8FdhdUcPK1aGm0.png",
             "order": 720,
             "position": {
                 "x": 50,
@@ -773,8 +793,10 @@
             }
         },
         {
-            "id": "placeholder-71",
-            "type": "placeholder",
+            "id": "honor-14",
+            "type": "honor",
+            "title": "驹泽乃依 - 紫水晶戒指得主",
+            "src": "https://pic.imgdd.cc/i/035HMFJt6Z9HC3X9Nb9nIE.png",
             "order": 730,
             "position": {
                 "x": 42,
@@ -782,8 +804,10 @@
             }
         },
         {
-            "id": "placeholder-72",
-            "type": "placeholder",
+            "id": "milestone-48",
+            "type": "milestone",
+            "title": "中野三玖 - 常规赛第50胜（第167位，50胜32负）（第四阶段第三轮达成）",
+            "src": "https://pic.imgdd.cc/i/035HMHpVUXddDTwNM8R3W7.png",
             "order": 740,
             "position": {
                 "x": 34,
@@ -791,8 +815,10 @@
             }
         },
         {
-            "id": "placeholder-73",
-            "type": "placeholder",
+            "id": "milestone-49",
+            "type": "milestone",
+            "title": "晓美焰 - 一对一第150场（第133位，36胜113负）（第四阶段第三轮达成）",
+            "src": "https://pic.imgdd.cc/i/035HMLfHhbT9V982jQ1nl7.png",
             "order": 750,
             "position": {
                 "x": 26,
@@ -1290,58 +1316,58 @@
         },
         {
             "from": "milestone-42",
-            "to": "placeholder-61"
+            "to": "milestone-43"
         },
         {
-            "from": "placeholder-61",
-            "to": "placeholder-62"
+            "from": "milestone-43",
+            "to": "milestone-44"
         },
         {
-            "from": "placeholder-62",
-            "to": "placeholder-63"
+            "from": "milestone-44",
+            "to": "milestone-45"
         },
         {
-            "from": "placeholder-63",
-            "to": "placeholder-64"
+            "from": "milestone-45",
+            "to": "milestone-46"
         },
         {
-            "from": "placeholder-64",
-            "to": "placeholder-65"
+            "from": "milestone-46",
+            "to": "milestone-47"
         },
         {
-            "from": "placeholder-65",
-            "to": "placeholder-66"
+            "from": "milestone-47",
+            "to": "honor-09"
         },
         {
-            "from": "placeholder-66",
-            "to": "placeholder-67"
+            "from": "honor-09",
+            "to": "honor-10"
         },
         {
-            "from": "placeholder-67",
-            "to": "placeholder-68"
+            "from": "honor-10",
+            "to": "honor-11"
         },
         {
-            "from": "placeholder-68",
-            "to": "placeholder-69"
+            "from": "honor-11",
+            "to": "honor-12"
         },
         {
-            "from": "placeholder-69",
-            "to": "placeholder-70"
+            "from": "honor-12",
+            "to": "honor-13"
         },
         {
-            "from": "placeholder-70",
-            "to": "placeholder-71"
+            "from": "honor-13",
+            "to": "honor-14"
         },
         {
-            "from": "placeholder-71",
-            "to": "placeholder-72"
+            "from": "honor-14",
+            "to": "milestone-48"
         },
         {
-            "from": "placeholder-72",
-            "to": "placeholder-73"
+            "from": "milestone-48",
+            "to": "milestone-49"
         },
         {
-            "from": "placeholder-73",
+            "from": "milestone-49",
             "to": "placeholder-74"
         },
         {
