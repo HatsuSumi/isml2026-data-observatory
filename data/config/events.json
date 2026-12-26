@@ -1785,14 +1785,45 @@
                         "start": "2026-12-14 20:00:00",
                         "end": "2026-12-15 19:59:59"
                     },
+                    "stats": {
+                        "votes": {
+                            "total": 3398
+                        }
+                    },
                     "matches": [
                         {
-                            "title": "第四阶段第五轮",
-                            "phase": "第四阶段"
+                            "title": "第四阶段第五轮-女性组别",
+                            "id": "phase4-r05-stellar-female",
+                            "phase": "第四阶段",
+                            "format": "battle",
+                            "chartType": "pie",
+                            "links": {
+                                "visualization": "pages/visualization/visualization.html?id=phase4-r05-stellar-female",
+                                "table": "pages/tables/battle-table.html?id=phase4-r05-stellar-female",
+                                "data": "data/phase4/stellar/female/73-phase4-r05-stellar-female.json",
+                                "internalData": "data/internal/phase4/stellar/female/73-phase4-r05-stellar-female.json",
+                                "groups": "pages/groups/groups.html?id=phase4.stellar.female",
+                                "rules": "pages/rules/rules.html?id=phase4"
+                            }
+                        },
+                        {
+                            "title": "第四阶段第五轮-男性组别",
+                            "id": "phase4-r05-stellar-male",
+                            "phase": "第四阶段",
+                            "format": "battle",
+                            "chartType": "pie",
+                            "links": {
+                                "visualization": "pages/visualization/visualization.html?id=phase4-r05-stellar-male",
+                                "table": "pages/tables/battle-table.html?id=phase4-r05-stellar-male",
+                                "data": "data/phase4/stellar/male/74-phase4-r05-stellar-male.json",
+                                "internalData": "data/internal/phase4/stellar/male/74-phase4-r05-stellar-male.json",
+                                "groups": "pages/groups/groups.html?id=phase4.stellar.male",
+                                "rules": "pages/rules/rules.html?id=phase4"
+                            }
                         }
                     ],
                     "details": {
-                        "format": ""
+                        "format": "单选单票制"
                     }
                 },
                 {

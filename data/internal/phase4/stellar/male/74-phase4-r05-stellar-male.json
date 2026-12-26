@@ -1,0 +1,486 @@
+{
+    "date": "2026-12-14 - 2026-12-15",
+    "event": "第四阶段第五轮-男性组别",
+    "data": [
+        {
+            "match": 1,
+            "contestants": [
+                {
+                    "participantId": "SM028",
+                    "votes": 1744,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM081",
+                    "votes": 478,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 2,
+            "contestants": [
+                {
+                    "participantId": "SM018",
+                    "votes": 537,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM032",
+                    "votes": 971,
+                    "result": "win"
+                }
+            ]
+        },
+        {
+            "match": 3,
+            "contestants": [
+                {
+                    "participantId": "SM094",
+                    "votes": 701,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM009",
+                    "votes": 802,
+                    "result": "win"
+                }
+            ]
+        },
+        {
+            "match": 4,
+            "contestants": [
+                {
+                    "participantId": "SM117",
+                    "votes": 742,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM033",
+                    "votes": 698,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 5,
+            "contestants": [
+                {
+                    "participantId": "SM041",
+                    "votes": 562,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM021",
+                    "votes": 907,
+                    "result": "win"
+                }
+            ]
+        },
+        {
+            "match": 6,
+            "contestants": [
+                {
+                    "participantId": "SM031",
+                    "votes": 666,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM126",
+                    "votes": 707,
+                    "result": "win"
+                }
+            ]
+        },
+        {
+            "match": 7,
+            "contestants": [
+                {
+                    "participantId": "SM026",
+                    "votes": 647,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM107",
+                    "votes": 775,
+                    "result": "win"
+                }
+            ]
+        },
+        {
+            "match": 8,
+            "contestants": [
+                {
+                    "participantId": "SM135",
+                    "votes": 729,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM096",
+                    "votes": 594,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 9,
+            "contestants": [
+                {
+                    "participantId": "SM001",
+                    "votes": 1391,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM002",
+                    "votes": 731,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 10,
+            "contestants": [
+                {
+                    "participantId": "SM019",
+                    "votes": 804,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM005",
+                    "votes": 674,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 11,
+            "contestants": [
+                {
+                    "participantId": "SM082",
+                    "votes": 511,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM008",
+                    "votes": 1044,
+                    "result": "win"
+                }
+            ]
+        },
+        {
+            "match": 12,
+            "contestants": [
+                {
+                    "participantId": "SM085",
+                    "votes": 956,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM025",
+                    "votes": 674,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 13,
+            "contestants": [
+                {
+                    "participantId": "SM110",
+                    "votes": 541,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM098",
+                    "votes": 712,
+                    "result": "win"
+                }
+            ]
+        },
+        {
+            "match": 14,
+            "contestants": [
+                {
+                    "participantId": "SM029",
+                    "votes": 689,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM108",
+                    "votes": 590,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 15,
+            "contestants": [
+                {
+                    "participantId": "SM091",
+                    "votes": 663,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM034",
+                    "votes": 641,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 16,
+            "contestants": [
+                {
+                    "participantId": "SM114",
+                    "votes": 628,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM097",
+                    "votes": 602,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 17,
+            "contestants": [
+                {
+                    "participantId": "SM004",
+                    "votes": 966,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM006",
+                    "votes": 776,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 18,
+            "contestants": [
+                {
+                    "participantId": "SM058",
+                    "votes": 823,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM035",
+                    "votes": 585,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 19,
+            "contestants": [
+                {
+                    "participantId": "SM086",
+                    "votes": 663,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM090",
+                    "votes": 718,
+                    "result": "win"
+                }
+            ]
+        },
+        {
+            "match": 20,
+            "contestants": [
+                {
+                    "participantId": "SM136",
+                    "votes": 593,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM037",
+                    "votes": 743,
+                    "result": "win"
+                }
+            ]
+        },
+        {
+            "match": 21,
+            "contestants": [
+                {
+                    "participantId": "SM109",
+                    "votes": 572,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM030",
+                    "votes": 797,
+                    "result": "win"
+                }
+            ]
+        },
+        {
+            "match": 22,
+            "contestants": [
+                {
+                    "participantId": "SM042",
+                    "votes": 679,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM095",
+                    "votes": 774,
+                    "result": "win"
+                }
+            ]
+        },
+        {
+            "match": 23,
+            "contestants": [
+                {
+                    "participantId": "SM023",
+                    "votes": 639,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM130",
+                    "votes": 742,
+                    "result": "win"
+                }
+            ]
+        },
+        {
+            "match": 24,
+            "contestants": [
+                {
+                    "participantId": "SM089",
+                    "votes": 736,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM140",
+                    "votes": 558,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 25,
+            "contestants": [
+                {
+                    "participantId": "SM003",
+                    "votes": 1197,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM017",
+                    "votes": 889,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 26,
+            "contestants": [
+                {
+                    "participantId": "SM024",
+                    "votes": 775,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM020",
+                    "votes": 684,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 27,
+            "contestants": [
+                {
+                    "participantId": "SM092",
+                    "votes": 537,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM088",
+                    "votes": 850,
+                    "result": "win"
+                }
+            ]
+        },
+        {
+            "match": 28,
+            "contestants": [
+                {
+                    "participantId": "SM036",
+                    "votes": 649,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM027",
+                    "votes": 727,
+                    "result": "win"
+                }
+            ]
+        },
+        {
+            "match": 29,
+            "contestants": [
+                {
+                    "participantId": "SM104",
+                    "votes": 1110,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM022",
+                    "votes": 596,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 30,
+            "contestants": [
+                {
+                    "participantId": "SM099",
+                    "votes": 655,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM112",
+                    "votes": 626,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 31,
+            "contestants": [
+                {
+                    "participantId": "SM138",
+                    "votes": 654,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM102",
+                    "votes": 652,
+                    "result": "loss"
+                }
+            ]
+        },
+        {
+            "match": 32,
+            "contestants": [
+                {
+                    "participantId": "SM100",
+                    "votes": 723,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM011",
+                    "votes": 630,
+                    "result": "loss"
+                }
+            ]
+        }
+    ]
+}
