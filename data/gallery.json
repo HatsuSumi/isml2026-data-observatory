@@ -903,8 +903,10 @@
             }
         },
         {
-            "id": "placeholder-81",
-            "type": "placeholder",
+            "id": "milestone-52",
+            "type": "milestone",
+            "title": "若叶睦 - 常规赛第50胜（第170位，50胜15负）（第四阶段第五轮达成）",
+            "src": "https://pic1.imgdd.cc/i/035Ol4dkXU6231fTpz2MKO.png",
             "order": 830,
             "position": {
                 "x": 34,
@@ -912,8 +914,10 @@
             }
         },
         {
-            "id": "placeholder-82",
-            "type": "placeholder",
+            "id": "milestone-53",
+            "type": "milestone",
+            "title": "里克·多拉 - 一对一第250场（第60位，223胜26负）（第四阶段第六轮达成）",
+            "src": "https://pic1.imgdd.cc/i/035Ol8DANDRRudxzzxqIVw.png",
             "order": 840,
             "position": {
                 "x": 42,
@@ -1410,14 +1414,14 @@
         },
         {
             "from": "match-16",
-            "to": "placeholder-81"
+            "to": "milestone-52"
         },
         {
-            "from": "placeholder-81",
-            "to": "placeholder-82"
+            "from": "milestone-52",
+            "to": "milestone-53"
         },
         {
-            "from": "placeholder-82",
+            "from": "milestone-53",
             "to": "placeholder-83"
         },
         {
