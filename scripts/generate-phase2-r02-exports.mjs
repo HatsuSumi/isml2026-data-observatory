@@ -54,7 +54,6 @@ function parseSource(gender) {
         const names = [...chunk.matchAll(/<span class="alt-name-text">([\s\S]*?)<\/span>/g)].map(match => clean(match[1]));
         const ips = [...chunk.matchAll(/<p class="contestantSeries">([\s\S]*?)<\/p>/g)].map(match => clean(match[1]));
         const votes = [...chunk.matchAll(/<h3 class="contestantVotes[^>]*>([\d,]+)<\/h3>/g)].map(match => Number(match[1].replace(/,/g, '')));
-        const avatars = [...chunk.matchAll(/<img class="contestantFlag[^>]*src="([^"]+)"/g)].map(match => match[1]);
         if (names.length !== 2 || ips.length !== 2 || votes.length !== 2) throw new Error(`${gender}: invalid arena ${index + 1}`);
         const contestants = names.map((name, itemIndex) => {
             const participantId = idsByName.get(`${name}\0${ips[itemIndex]}`);
@@ -67,7 +66,7 @@ function parseSource(gender) {
                 name,
                 ip: ips[itemIndex],
                 cv: profile?.cv || '',
-                avatar: avatars[itemIndex] || ''
+                avatar: profile?.avatar || ''
             };
         });
         return { match: index + 1, contestants };

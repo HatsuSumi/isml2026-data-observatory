@@ -41,6 +41,13 @@ const CONFIG = {
 };
 
 const DATE_PUBLIC = '2026-10-23 - 2026-10-24';
+const avatarByParticipantId = new Map();
+for (const file of ['female/41-phase2-r01-stellar-female.json', 'male/42-phase2-r01-stellar-male.json']) {
+  const { data } = JSON.parse(fs.readFileSync(path.join(root, 'data/phase2/stellar', file), 'utf8'));
+  for (const { contestants } of data) {
+    for (const { participantId, avatar } of contestants) avatarByParticipantId.set(participantId, avatar);
+  }
+}
 
 function clean(value) {
   return value.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').trim();
@@ -49,7 +56,6 @@ function clean(value) {
 function parseIrv(html) {
   const names = [...html.matchAll(/<span class="alt-name-text">([\s\S]*?)<\/span>/g)].map(m => clean(m[1]));
   const ips = [...html.matchAll(/<p class="contestantSeries">([\s\S]*?)<\/p>/g)].map(m => clean(m[1]));
-  const avatars = [...html.matchAll(/<img class="contestantFlag[^>]*src="([^"]+)"/g)].map(m => m[1]);
   const rows = [...html.matchAll(/<tr>([\s\S]*?)<\/tr>/g)]
     .map(row => row[1])
     .filter(rowHtml => rowHtml.includes('<td>'));
@@ -70,7 +76,7 @@ function parseIrv(html) {
       if (marks[round] === 'victoryText') { finalResult = '胜者'; break; }
       if (marks[round] === 'eliminatedText') { eliminationRound = round + 1; break; }
     }
-    return { name, ip: ips[index], avatar: avatars[index] || '', votes, marks, eliminationRound, finalResult };
+    return { name, ip: ips[index], votes, marks, eliminationRound, finalResult };
   });
   return { contestants, roundCount, columnCount };
 }
@@ -180,7 +186,7 @@ for (const gender of ['female', 'male']) {
   const records = contestants.map(contestant => {
     const participantId = config.ids[`${contestant.name}\0${contestant.ip}`];
     if (!participantId) throw new Error(`${gender}: no participantId for ${contestant.name} / ${contestant.ip}`);
-    return { ...contestant, participantId };
+    return { ...contestant, participantId, avatar: avatarByParticipantId.get(participantId) || '' };
   });
 
   const winner = records.find(record => record.finalResult === '胜者');
