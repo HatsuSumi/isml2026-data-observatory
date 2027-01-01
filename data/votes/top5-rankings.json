@@ -1538,5 +1538,53 @@
                 "votes": 1044
             }
         ]
+    },
+    "第四阶段第六轮-恒星女子外卡赛": {
+        "top5": [
+            {
+                "participantId": "SF101",
+                "votes": 628
+            },
+            {
+                "participantId": "SF024",
+                "votes": 491
+            },
+            {
+                "participantId": "SF048",
+                "votes": 488
+            },
+            {
+                "participantId": "SF126",
+                "votes": 488
+            },
+            {
+                "participantId": "SF031",
+                "votes": 482
+            }
+        ]
+    },
+    "第四阶段第六轮-恒星男子外卡赛": {
+        "top5": [
+            {
+                "participantId": "SM130",
+                "votes": 483
+            },
+            {
+                "participantId": "SM025",
+                "votes": 420
+            },
+            {
+                "participantId": "SM126",
+                "votes": 398
+            },
+            {
+                "participantId": "SM117",
+                "votes": 394
+            },
+            {
+                "participantId": "SM037",
+                "votes": 388
+            }
+        ]
     }
 }

@@ -1,0 +1,105 @@
+{
+    "date": "2026-12-18 - 2026-12-19",
+    "event": "第四阶段第六轮-恒星男子蓝宝石垂饰赛",
+    "rounds": [
+        1
+    ],
+    "data": [
+        {
+            "participantId": "SM028",
+            "name": "菜月昴",
+            "ip": "Re:从零开始的异世界生活",
+            "avatar": "",
+            "votes": [
+                1266
+            ],
+            "finalRank": 1,
+            "eliminationRound": null,
+            "finalResult": "胜者"
+        },
+        {
+            "participantId": "SM001",
+            "name": "空",
+            "ip": "NO GAME NO LIFE 游戏人生",
+            "avatar": "",
+            "votes": [
+                156
+            ],
+            "finalRank": 4,
+            "eliminationRound": 1,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SM003",
+            "name": "里克·多拉",
+            "ip": "NO GAME NO LIFE 游戏人生",
+            "avatar": "",
+            "votes": [
+                88
+            ],
+            "finalRank": 7,
+            "eliminationRound": 1,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SM104",
+            "name": "小智",
+            "ip": "宝可梦",
+            "avatar": "",
+            "votes": [
+                185
+            ],
+            "finalRank": 3,
+            "eliminationRound": 1,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SM058",
+            "name": "比企谷八幡",
+            "ip": "我的青春恋爱物语果然有问题。",
+            "avatar": "",
+            "votes": [
+                191
+            ],
+            "finalRank": 2,
+            "eliminationRound": 1,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SM019",
+            "name": "温水和彦",
+            "ip": "败犬女主太多了！",
+            "avatar": "",
+            "votes": [
+                143
+            ],
+            "finalRank": 5,
+            "eliminationRound": 1,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SM009",
+            "name": "莱因哈鲁特·范·阿斯特雷亚",
+            "ip": "Re:从零开始的异世界生活",
+            "avatar": "",
+            "votes": [
+                84
+            ],
+            "finalRank": 8,
+            "eliminationRound": 1,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SM030",
+            "name": "佐藤和真",
+            "ip": "为美好的世界献上祝福！",
+            "avatar": "",
+            "votes": [
+                127
+            ],
+            "finalRank": 6,
+            "eliminationRound": 1,
+            "finalResult": "淘汰"
+        }
+    ]
+}

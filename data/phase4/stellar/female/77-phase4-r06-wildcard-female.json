@@ -1,0 +1,126 @@
+{
+    "date": "2026-12-18 - 2026-12-19",
+    "event": "第四阶段第六轮-恒星女子外卡赛",
+    "data": [
+        {
+            "participantId": "SF101",
+            "votes": 628,
+            "result": "win",
+            "name": "中野三玖",
+            "ip": "五等分的新娘",
+            "avatar": "https://pic1.imgdb.cn/item/6739613ed29ded1a8c465c2c.png",
+            "rank": 1,
+            "finalResult": "晋级"
+        },
+        {
+            "participantId": "SF024",
+            "votes": 491,
+            "result": "win",
+            "name": "艾拉",
+            "ip": "可塑性记忆",
+            "avatar": "https://pic1.imgdb.cn/item/673961bad29ded1a8c46ac2a.png",
+            "rank": 2,
+            "finalResult": "晋级"
+        },
+        {
+            "participantId": "SF048",
+            "votes": 488,
+            "result": "win",
+            "name": "拉姆",
+            "ip": "Re:从零开始的异世界生活",
+            "avatar": "https://pic.imgdd.cc/i/034cLTwx96R3QPSt6r9RAF.png",
+            "rank": 3,
+            "finalResult": "晋级"
+        },
+        {
+            "participantId": "SF126",
+            "votes": 488,
+            "result": "win",
+            "name": "椎名真昼",
+            "ip": "关于我在无意间被隔壁的天使变成废柴这件事",
+            "avatar": "https://pic1.imgdb.cn/item/6785d8d6d0e0a243d4f411eb.png",
+            "rank": 4,
+            "finalResult": "晋级"
+        },
+        {
+            "participantId": "SF031",
+            "votes": 482,
+            "result": "loss",
+            "name": "喜多川海梦",
+            "ip": "更衣人偶坠入爱河",
+            "avatar": "https://pic1.imgdb.cn/item/67418e3fd29ded1a8cd920fd.png",
+            "rank": 5,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SF021",
+            "votes": 473,
+            "result": "loss",
+            "name": "安和昴",
+            "ip": "少女乐队的呐喊",
+            "avatar": "https://pic1.imgdb.cn/item/69f3294af97149b1cf36fc1d.png",
+            "rank": 6,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SF049",
+            "votes": 472,
+            "result": "loss",
+            "name": "和栗薰子",
+            "ip": "薰香花朵凛然绽放",
+            "avatar": "https://pic.imgdd.cc/i/034YkFdBHFEuK7FTMLX0Hv.png",
+            "rank": 7,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SF129",
+            "votes": 469,
+            "result": "loss",
+            "name": "阿尔托莉雅·潘德拉贡",
+            "ip": "Fate系列",
+            "avatar": "https://pic1.imgdb.cn/item/6739c600d29ded1a8c978285.png",
+            "rank": 8,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SF136",
+            "votes": 455,
+            "result": "loss",
+            "name": "鹿目圆",
+            "ip": "魔法少女小圆",
+            "avatar": "https://pic1.imgdb.cn/item/6735f305d29ded1a8cade1ab.png",
+            "rank": 9,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SF040",
+            "votes": 421,
+            "result": "loss",
+            "name": "惠惠",
+            "ip": "为美好的世界献上祝福！",
+            "avatar": "https://pic1.imgdb.cn/item/67404a34d29ded1a8cd26270.png",
+            "rank": 10,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SF006",
+            "votes": 398,
+            "result": "loss",
+            "name": "远坂凛",
+            "ip": "Fate系列",
+            "avatar": "https://pic1.imgdb.cn/item/673961a9d29ded1a8c46a1f0.png",
+            "rank": 11,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SF037",
+            "votes": 385,
+            "result": "loss",
+            "name": "藤原千花",
+            "ip": "辉夜大小姐想让我告白～天才们的恋爱头脑战～",
+            "avatar": "https://pic1.imgdb.cn/item/677fbc90d0e0a243d4f2c8eb.png",
+            "rank": 12,
+            "finalResult": "淘汰"
+        }
+    ]
+}

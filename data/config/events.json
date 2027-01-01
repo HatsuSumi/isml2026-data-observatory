@@ -1833,12 +1833,91 @@
                     },
                     "matches": [
                         {
-                            "title": "第四阶段第六轮",
-                            "phase": "第四阶段"
+                            "title": "第四阶段第六轮-恒星女子蓝宝石项链赛",
+                            "id": "phase4-r06-necklace-female",
+                            "phase": "第四阶段",
+                            "format": "necklace",
+                            "chartType": "line",
+                            "details": {
+                                "format": "排序复选制",
+                                "qualified": {
+                                    "description": "8名角色按轮次逐轮淘汰，最终产生胜者"
+                                }
+                            },
+                            "links": {
+                                "visualization": "pages/visualization/visualization.html?id=phase4-r06-necklace-female",
+                                "table": "pages/tables/battle-table.html?id=phase4-r06-necklace-female",
+                                "data": "data/phase4/stellar/female/75-phase4-r06-necklace-female.json",
+                                "internalData": "data/internal/phase4/stellar/female/75-phase4-r06-necklace-female.json",
+                                "rules": "pages/rules/rules.html?id=phase4"
+                            }
+                        },
+                        {
+                            "title": "第四阶段第六轮-恒星男子蓝宝石垂饰赛",
+                            "id": "phase4-r06-necklace-male",
+                            "phase": "第四阶段",
+                            "format": "necklace",
+                            "chartType": "line",
+                            "details": {
+                                "format": "排序复选制",
+                                "qualified": {
+                                    "description": "8名角色按轮次逐轮淘汰，最终产生胜者"
+                                }
+                            },
+                            "links": {
+                                "visualization": "pages/visualization/visualization.html?id=phase4-r06-necklace-male",
+                                "table": "pages/tables/battle-table.html?id=phase4-r06-necklace-male",
+                                "data": "data/phase4/stellar/male/76-phase4-r06-necklace-male.json",
+                                "internalData": "data/internal/phase4/stellar/male/76-phase4-r06-necklace-male.json",
+                                "rules": "pages/rules/rules.html?id=phase4"
+                            }
+                        },
+                        {
+                            "title": "第四阶段第六轮-恒星女子外卡赛",
+                            "id": "phase4-r06-wildcard-female",
+                            "phase": "第四阶段",
+                            "format": "wildcard",
+                            "chartType": "bar",
+                            "details": {
+                                "format": "有限投票制（可投票上限：4）",
+                                "qualified": {
+                                    "description": "前4名晋级，其余角色淘汰"
+                                }
+                            },
+                            "links": {
+                                "visualization": "pages/visualization/visualization.html?id=phase4-r06-wildcard-female",
+                                "table": "pages/tables/battle-table.html?id=phase4-r06-wildcard-female",
+                                "data": "data/phase4/stellar/female/77-phase4-r06-wildcard-female.json",
+                                "internalData": "data/internal/phase4/stellar/female/77-phase4-r06-wildcard-female.json",
+                                "rules": "pages/rules/rules.html?id=phase4"
+                            }
+                        },
+                        {
+                            "title": "第四阶段第六轮-恒星男子外卡赛",
+                            "id": "phase4-r06-wildcard-male",
+                            "phase": "第四阶段",
+                            "format": "wildcard",
+                            "chartType": "bar",
+                            "details": {
+                                "format": "有限投票制（可投票上限：4）",
+                                "qualified": {
+                                    "description": "前4名晋级，其余角色淘汰"
+                                }
+                            },
+                            "links": {
+                                "visualization": "pages/visualization/visualization.html?id=phase4-r06-wildcard-male",
+                                "table": "pages/tables/battle-table.html?id=phase4-r06-wildcard-male",
+                                "data": "data/phase4/stellar/male/78-phase4-r06-wildcard-male.json",
+                                "internalData": "data/internal/phase4/stellar/male/78-phase4-r06-wildcard-male.json",
+                                "rules": "pages/rules/rules.html?id=phase4"
+                            }
                         }
                     ],
                     "details": {
-                        "format": ""
+                        "format": "排序复选制",
+                        "qualified": {
+                            "description": "8名角色按轮次逐轮淘汰，最终产生胜者"
+                        }
                     }
                 }
             ]

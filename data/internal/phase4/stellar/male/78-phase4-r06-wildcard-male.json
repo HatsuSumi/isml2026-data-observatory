@@ -1,0 +1,71 @@
+{
+    "date": "2026-12-18 - 2026-12-19",
+    "event": "第四阶段第六轮-恒星男子外卡赛",
+    "data": [
+        {
+            "match": 1,
+            "contestants": [
+                {
+                    "participantId": "SM130",
+                    "votes": 483,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM025",
+                    "votes": 420,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM126",
+                    "votes": 398,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM117",
+                    "votes": 394,
+                    "result": "win"
+                },
+                {
+                    "participantId": "SM037",
+                    "votes": 388,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM036",
+                    "votes": 376,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM089",
+                    "votes": 372,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM100",
+                    "votes": 362,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM099",
+                    "votes": 340,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM110",
+                    "votes": 339,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM026",
+                    "votes": 330,
+                    "result": "loss"
+                },
+                {
+                    "participantId": "SM082",
+                    "votes": 326,
+                    "result": "loss"
+                }
+            ]
+        }
+    ]
+}

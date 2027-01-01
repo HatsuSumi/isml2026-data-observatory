@@ -1,0 +1,150 @@
+{
+    "date": "2026-12-18 - 2026-12-19",
+    "event": "第四阶段第六轮-恒星女子蓝宝石项链赛",
+    "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "data": [
+        {
+            "participantId": "SF002",
+            "name": "时崎狂三",
+            "ip": "约会大作战",
+            "avatar": "https://pic1.imgdb.cn/item/67395e40d29ded1a8c440b34.png",
+            "votes": [
+                876,
+                886,
+                911,
+                942,
+                965,
+                1015
+            ],
+            "finalRank": 1,
+            "eliminationRound": null,
+            "finalResult": "胜者"
+        },
+        {
+            "participantId": "SF023",
+            "name": "四宫辉夜",
+            "ip": "辉夜大小姐想让我告白～天才们的恋爱头脑战～",
+            "avatar": "https://pic1.imgdb.cn/item/6739b53ed29ded1a8c8aae29.png",
+            "votes": [
+                136,
+                null,
+                null,
+                null,
+                null,
+                null
+            ],
+            "finalRank": 8,
+            "eliminationRound": 1,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SF034",
+            "name": "爱蜜莉雅",
+            "ip": "Re:从零开始的异世界生活",
+            "avatar": "https://pic1.imgdb.cn/item/67396195d29ded1a8c469653.png",
+            "votes": [
+                268,
+                284,
+                301,
+                351,
+                398,
+                464
+            ],
+            "finalRank": 3,
+            "eliminationRound": 6,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SF017",
+            "name": "白",
+            "ip": "NO GAME NO LIFE 游戏人生",
+            "avatar": "https://pic1.imgdb.cn/item/67396180d29ded1a8c468667.png",
+            "votes": [
+                173,
+                182,
+                201,
+                null,
+                null,
+                null
+            ],
+            "finalRank": 6,
+            "eliminationRound": 3,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SF091",
+            "name": "平泽唯",
+            "ip": "轻音少女",
+            "avatar": "https://pic1.imgdb.cn/item/67395e01d29ded1a8c43d7cf.png",
+            "votes": [
+                213,
+                232,
+                267,
+                290,
+                328,
+                null
+            ],
+            "finalRank": 4,
+            "eliminationRound": 5,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SF092",
+            "name": "千反田爱瑠",
+            "ip": "冰菓",
+            "avatar": "https://pic1.imgdb.cn/item/678b5cd0d0e0a243d4f5699f.png",
+            "votes": [
+                139,
+                162,
+                null,
+                null,
+                null,
+                null
+            ],
+            "finalRank": 7,
+            "eliminationRound": 2,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SF090",
+            "name": "喜多郁代",
+            "ip": "孤独摇滚！",
+            "avatar": "https://pic1.imgdb.cn/item/6739682ad29ded1a8c4b0962.png",
+            "votes": [
+                246,
+                256,
+                280,
+                316,
+                369,
+                510
+            ],
+            "finalRank": 2,
+            "eliminationRound": 6,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SF004",
+            "name": "芙莉莲",
+            "ip": "葬送的芙莉莲",
+            "avatar": "https://pic1.imgdb.cn/item/6785d898d0e0a243d4f411de.png",
+            "votes": [
+                176,
+                193,
+                209,
+                231,
+                null,
+                null
+            ],
+            "finalRank": 5,
+            "eliminationRound": 4,
+            "finalResult": "淘汰"
+        }
+    ]
+}

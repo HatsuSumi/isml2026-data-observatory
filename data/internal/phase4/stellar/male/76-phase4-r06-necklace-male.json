@@ -1,0 +1,51 @@
+{
+    "date": "2026-12-18 - 2026-12-19",
+    "event": "第四阶段第六轮-恒星男子蓝宝石垂饰赛",
+    "data": [
+        {
+            "round": 1,
+            "contestants": [
+                {
+                    "participantId": "SM028",
+                    "votes": 1266,
+                    "status": "winner"
+                },
+                {
+                    "participantId": "SM001",
+                    "votes": 156,
+                    "status": "eliminated"
+                },
+                {
+                    "participantId": "SM003",
+                    "votes": 88,
+                    "status": "eliminated"
+                },
+                {
+                    "participantId": "SM104",
+                    "votes": 185,
+                    "status": "eliminated"
+                },
+                {
+                    "participantId": "SM058",
+                    "votes": 191,
+                    "status": "eliminated"
+                },
+                {
+                    "participantId": "SM019",
+                    "votes": 143,
+                    "status": "eliminated"
+                },
+                {
+                    "participantId": "SM009",
+                    "votes": 84,
+                    "status": "eliminated"
+                },
+                {
+                    "participantId": "SM030",
+                    "votes": 127,
+                    "status": "eliminated"
+                }
+            ]
+        }
+    ]
+}

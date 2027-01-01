@@ -1,0 +1,126 @@
+{
+    "date": "2026-12-18 - 2026-12-19",
+    "event": "第四阶段第六轮-恒星男子外卡赛",
+    "data": [
+        {
+            "participantId": "SM130",
+            "votes": 483,
+            "result": "win",
+            "name": "乔鲁诺·乔巴拿",
+            "ip": "JoJo的奇妙冒险",
+            "avatar": "",
+            "rank": 1,
+            "finalResult": "晋级"
+        },
+        {
+            "participantId": "SM025",
+            "votes": 420,
+            "result": "win",
+            "name": "一方通行",
+            "ip": "魔法禁书目录",
+            "avatar": "",
+            "rank": 2,
+            "finalResult": "晋级"
+        },
+        {
+            "participantId": "SM126",
+            "votes": 398,
+            "result": "win",
+            "name": "工藤新一",
+            "ip": "名侦探柯南",
+            "avatar": "",
+            "rank": 3,
+            "finalResult": "晋级"
+        },
+        {
+            "participantId": "SM117",
+            "votes": 394,
+            "result": "win",
+            "name": "灶门炭治郎",
+            "ip": "鬼灭之刃",
+            "avatar": "",
+            "rank": 4,
+            "finalResult": "晋级"
+        },
+        {
+            "participantId": "SM037",
+            "votes": 388,
+            "result": "loss",
+            "name": "漩涡鸣人",
+            "ip": "火影忍者",
+            "avatar": "",
+            "rank": 5,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SM036",
+            "votes": 376,
+            "result": "loss",
+            "name": "艾伦·耶格尔",
+            "ip": "进击的巨人",
+            "avatar": "",
+            "rank": 6,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SM089",
+            "votes": 372,
+            "result": "loss",
+            "name": "五河士道",
+            "ip": "约会大作战",
+            "avatar": "",
+            "rank": 7,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SM100",
+            "votes": 362,
+            "result": "loss",
+            "name": "宇智波鼬",
+            "ip": "火影忍者",
+            "avatar": "",
+            "rank": 8,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SM099",
+            "votes": 340,
+            "result": "loss",
+            "name": "碇真嗣",
+            "ip": "新世纪福音战士",
+            "avatar": "",
+            "rank": 9,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SM110",
+            "votes": 339,
+            "result": "loss",
+            "name": "吉尔伽美什",
+            "ip": "Fate系列",
+            "avatar": "",
+            "rank": 10,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SM026",
+            "votes": 330,
+            "result": "loss",
+            "name": "休塔尔克",
+            "ip": "葬送的芙莉莲",
+            "avatar": "",
+            "rank": 11,
+            "finalResult": "淘汰"
+        },
+        {
+            "participantId": "SM082",
+            "votes": 326,
+            "result": "loss",
+            "name": "音无结弦",
+            "ip": "Angel Beats!",
+            "avatar": "",
+            "rank": 12,
+            "finalResult": "淘汰"
+        }
+    ]
+}
